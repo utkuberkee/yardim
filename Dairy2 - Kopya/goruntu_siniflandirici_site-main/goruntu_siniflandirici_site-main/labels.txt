@@ -1,0 +1,3 @@
+0 pil
+1 plastik sise
+2 cam sise
